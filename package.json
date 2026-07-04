@@ -1,0 +1,26 @@
+{
+  "name": "credential-isolation-autonomous-ai-coders",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: Use-time file-projected tokens, an env-exclusion threat model for the code-writing AI as an insider, per-operation URL splicing, a pure fail-closed tenant×repo routing matrix, and a pre-push target assertion enforced outside the AI sandbox.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/credential-isolation-autonomous-ai-coders",
+  "keywords": [
+    "AI agent security",
+    "credential isolation",
+    "environment variable exfiltration",
+    "multi-tenant CI/CD",
+    "fail-closed authorization",
+    "supply-chain security",
+    "least privilege"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

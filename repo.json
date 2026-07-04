@@ -1,0 +1,14 @@
+{
+  "name": "credential-isolation-autonomous-ai-coders",
+  "description": "Use-time file-projected tokens, an env-exclusion threat model for the code-writing AI as an insider, per-operation URL splicing, a pure fail-closed tenant×repo routing matrix, and a pre-push target assertion enforced outside the AI sandbox.",
+  "topics": [
+    "ai-agent-security",
+    "credential-isolation",
+    "supply-chain-security",
+    "fail-closed",
+    "prior-art",
+    "defensive-publication"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

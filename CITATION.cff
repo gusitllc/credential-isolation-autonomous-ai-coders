@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Credential-Isolation Protocol for Autonomous AI Coders in Multi-Tenant Repositories"
+abstract: >-
+  Autonomous AI coding agents that branch, commit, and push on behalf of a fleet invert the assumption behind conventional CI secret handling. Continuous-integration secret models deliver credentials through environment variables and rely on log masking, because they assume the untrusted principal is a human or an external attacker reading logs — not the code author itself. When the code author is a large-language-model agent that runs in-process with the orchestrator, inherits its environment, and can emit arbitrary files and network calls under an auto-accept edit mode, an environment-delivered token is an open exfiltration channel and log masking is irrelevant. This defensive publication discloses a credential-isolation protocol purpose-built for this AI-insider threat model: per-repository tokens projected as read-only (0400) files and read only at the moment of use, never placed in any environment inherited by the AI child; per-operation splicing of the token into a single git remote URL, bypassing the host-keyed credential store, with inline-credential redaction on every output path; a pure, input/output-free tenant-class × repository-class routing matrix in which cross-tenant fallback is structurally blocked and the guardrail runs unconditionally even while the build-elsewhere capability is dark; and a pre-push target assertion that re-verifies the checkout's origin host, owner, and repository immediately before pushing, in the runner, outside the AI harness's permission rules. The disclosure establishes dated, enabling public prior art over the mechanism and its combination. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - AI agent security
+  - credential isolation
+  - environment variable exfiltration
+  - multi-tenant CI/CD
+  - fail-closed authorization
+  - supply-chain security
+  - least privilege
+repository-code: "https://github.com/gusitllc/credential-isolation-autonomous-ai-coders"
